@@ -1,9 +1,9 @@
 cask "stalker-gamma-server" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.50.0"
-  sha256 arm:   "4a727857bb86e8f143f514351628ca982d2f6f7f5d6ab7531aaae8bfcdd00c80",
-         intel: "3ddea544713fa117ab7bfbbf5748f41d7d8de489580c1e52e97fd17ad2010137"
+  version "1.51.0"
+  sha256 arm:   "b102fd8d99bb043facdb58131c4350349c3ef77488661d0c0c3d08e562f17d27",
+         intel: "562e83b8e2a8bb7f73c99f22fa1e8f74d740b0a507dc9b81e1bcdc1e131fe4a3"
 
   url "https://github.com/FaithBeam/stalker-gamma-cli/releases/download/#{version}/stalker-gamma-server+mac.#{arch}.tar.gz"
   name "stalker-gamma-server"
